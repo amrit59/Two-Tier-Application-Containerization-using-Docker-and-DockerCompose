@@ -17,5 +17,5 @@ This project demonstrates a two-tier application consisting of a Flask web appli
 ## Security
 Docker Scout was used to scan Docker images for vulnerabilities.
 =======
-# Two-Tier-Application-Containerization-using-Docker-and-DockerCompose
+# Two-Tier-Application-Containerization-using-Docker-and-DockerCompose with CI/CD
 >>>>>>> 11689454bbd9d16619d97b56d010340d8cf59d4d
